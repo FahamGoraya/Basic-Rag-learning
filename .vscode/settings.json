@@ -1,0 +1,7 @@
+{
+  "code-runner.executorMap": {
+    "typescript": "node --env-file=.env $fullFileName"
+  },
+  "code-runner.fileDirectoryAsCwd": false,
+  "code-runner.saveFileBeforeRun": true
+}
