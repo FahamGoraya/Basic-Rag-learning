@@ -1,0 +1,25 @@
+{
+  "name": "basic-rag-learning",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FahamGoraya/Basic-Rag-learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/FahamGoraya/Basic-Rag-learning/issues"
+  },
+  "homepage": "https://github.com/FahamGoraya/Basic-Rag-learning#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
